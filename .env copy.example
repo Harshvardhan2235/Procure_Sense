@@ -1,6 +1,0 @@
-# Copy this file to .env and fill in your real PostgreSQL credentials
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=procuresense
-DB_USER=postgres
-DB_PASSWORD=postgres
